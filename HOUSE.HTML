@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Houses and rooms available</title>   
+       
+       <style>
+    body{
+        background:linear-gradient(to right,#020224,#4c23bb);    
+        padding: 0;    
+        margin: 0;
+        background-blend-mode: multiply;
+        align-items: center;
+        display: flex   ;
+        flex-direction: column;
+        height: 100vh;
+        margin-top: 0;
+        padding-top: 0;    
+        transition: all 0.8s ease-in-out;
+        background-image: ();
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+
+
+}   
+ header{
+    width: 100%;
+    background: linear-gradient(to left,#070733,#3b296d);
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+
+}      
+  nav{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        margin-left: 25%;
+        width: 50%;
+        border-radius: 0.625rem;
+        background-color: white;
+        height: 2rem;
+
+    }   
+    nav a{
+        color: black;
+        text-decoration: none;
+        margin: 0 1rem;
+        font-size: 1rem;
+
+    }
+    nav a:hover{
+        font-weight: bold;
+        transition: color 0.3s ease;
+
+    }      
+    #sign{
+    position: absolute;
+    right: 2rem;
+    margin-top: -1rem;
+    padding: 0.5rem 1rem;
+    background-color: #03b0f5;
+    color: white;
+    border: none;
+    border-radius: 0.925rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 0 5px #03b0f5;
+     right: 1rem;
+        top: 3.2rem;
+        padding: 0.2rem;
+    display: block;
+
+}
+.profile{
+    margin-left: 92%;
+    margin-top: -1.82rem;
+    margin-bottom: 1rem;
+    width: 2rem;    
+    height: 2rem;
+    overflow: hidden;
+    border-radius: 50%;
+
+
+
+}
+image{
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%; 
+    object-fit: cover;
+    overflow: hidden;
+    display: block;
+
+}
+    @media (max-width: 768px) {
+        
+        nav a{
+            font-size: 0.9rem;
+            padding-left: 0.15rem
+        }
+    nav{
+        width: 75%;
+        margin-left: 10%;
+
+        }
+        
+        
+    } 
+    #sign{
+    margin-left: 90%;
+    font-size: 10px;
+     margin-top: -1rem;   
+
+}   
+  #sign a{
+    text-decoration: none;
+    color:white;
+
+}     
+ nav a:active{      
+       text-decoration: underline;
+       font-weight: 700;
+       background-color: rgba(0, 0, 0, 0.3);
+       
+       
+ }
+       
+       
+       
+       
+       
+       </style>
+       
+</head>
+       <body>
+        <header>
+        <nav>
+    <a href="index.html">Home</a>
+    <a href="BOOK.HTML">Book</a>
+    <a href="RENT.HTML">Pay</a>
+    <a href="HOUSE.HTML">House</a>
+    
+    
+    </nav>
+    
+    <button id="sign"><a href="LOGIN.HTML">Sign In </a></button>
+    
+    <div class="profile" id="profile">
+    <a href="PROFILE.HTML"><img src="Image9.jpg" alt="profile photo" id="profileImg" ></a>
+   </div>
+        
+        
+        </header>
+        
+        <input type="search" name="search" id="rooms" placeholder="search available rooms...">
+        
+        
+        <section class="main">
+        
+        
+        <div class="House-container" id="container">
+            
+        <!--houses will be injected using javascript-->
+        
+        
+        
+        </div>
+        
+        
+        
+        
+       </section>
+        
+        <footer>
+        
+        
+        
+        </footer>
+        
+<script>
+         
+    const dp = document.getElementById("profile");
+    const sign = document.querySelector("#sign");
+
+    const logg = localStorage.getItem("loggedInUser");
+    const pass1 = localStorage.getItem("password1");
+    const pass = localStorage.getItem("password");
+
+    function showDp() {
+    if (pass && pass1) {
+        dp.style.display = "block";
+        sign.style.display = "none";
+    } else {
+        dp.style.display = "none";
+        sign.style.display = "block";
+      }
+    }
+
+    window.onload = showDp;
+        
+        
+        const houses=[
+            {
+                room:"001",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg",
+                floor:"Ground floor"
+                
+            },
+            {
+                room:"002",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg",
+                floor:"Ground floor"
+                
+            },
+            {
+                room:"003",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg",
+                floor:"Ground floor"
+        
+            },
+            {
+                room:"004",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg",
+                floor:"Ground floor"
+        
+            },
+            {
+                room:"005",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg",
+                floor:"Ground floor"
+        
+            },
+            {
+                room:"006",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg",
+                floor:"Ground floor"
+        
+            },
+            {
+                room:"007",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg",
+                floor:"Ground floor"
+        
+            },
+        
+            {
+                room:"008",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg",
+                floor:"Ground floor"
+        
+            },
+            {
+                room:"009",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg",
+                floor:"Ground floor"
+        
+            },
+            {
+                room:"101",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"102",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"103",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"104",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"105",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"106",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"107",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"108",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"109",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"201",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"202",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"203",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"204",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"205",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"206",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"207",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"208",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+            {
+                room:"209",
+                type:"Shop",
+                rent:12000,
+                pic:"Image6.jpg"
+        
+            },
+        
+        
+        
+        
+        ];
+        
+        const rooms=document.getElementById("container");
+        
+        function showRooms(housing){
+            
+        rooms.innerHTML='';
+        housing.forEach(house=>{
+        const card=document.createElement("div");
+        card.classList.add("card");
+        
+        card.innerHTML=`<img src="${house.pic}" >
+            <p id="room-type">${house.type}</p>
+            <p id="room">ROOM NUMBER ${house.room}</p>
+            <p id="rent">Rent Ksh ${house.rent}</p>
+        
+        `;
+        
+        rooms.appendChild(card);
+        
+        });        
+        
+        
+        }
+        
+        showRooms(houses);
+        
+        
+        
+        
+</script>
+        
+       </body>
+</html>
+       
+       
+       
+       
